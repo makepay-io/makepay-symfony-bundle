@@ -1,0 +1,10 @@
+{
+  "name": "@makepay/symfony-bundle-validation",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Repository metadata validation for the MakePay Symfony bundle.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  }
+}

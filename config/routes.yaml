@@ -1,0 +1,4 @@
+make_pay_webhook:
+  path: /webhooks/makepay
+  controller: MakePay\Bundle\MakePayBundle\Controller\WebhookController
+  methods: [POST]

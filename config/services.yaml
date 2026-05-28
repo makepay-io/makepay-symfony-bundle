@@ -1,0 +1,20 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+
+  MakePay\Bundle\MakePayBundle\:
+    resource: '../src/*'
+    exclude:
+      - '../src/DependencyInjection'
+      - '../src/MakePayBundle.php'
+
+  MakePay\Bundle\MakePayBundle\Client\MakePayClient:
+    arguments:
+      $baseUrl: '%make_pay.base_url%'
+      $keyId: '%make_pay.key_id%'
+      $keySecret: '%make_pay.key_secret%'
+
+  MakePay\Bundle\MakePayBundle\Webhook\WebhookVerifier:
+    arguments:
+      $webhookSecret: '%make_pay.webhook_secret%'

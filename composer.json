@@ -1,0 +1,51 @@
+{
+  "name": "makepay/symfony-bundle",
+  "type": "symfony-bundle",
+  "description": "Symfony bundle for MakePay payment links and signed webhooks.",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "MakePay",
+      "email": "info@makepay.io"
+    }
+  ],
+  "require": {
+    "php": "^8.2",
+    "symfony/config": "^6.4 || ^7.0 || ^8.0",
+    "symfony/dependency-injection": "^6.4 || ^7.0 || ^8.0",
+    "symfony/event-dispatcher-contracts": "^3.0",
+    "symfony/http-client": "^6.4 || ^7.0 || ^8.0",
+    "symfony/http-foundation": "^6.4 || ^7.0 || ^8.0",
+    "symfony/http-kernel": "^6.4 || ^7.0 || ^8.0",
+    "symfony/routing": "^6.4 || ^7.0 || ^8.0",
+    "symfony/yaml": "^6.4 || ^7.0 || ^8.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "MakePay\\Bundle\\MakePayBundle\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "MakePay\\Bundle\\MakePayBundle\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "symfony": {
+      "allow-contrib": true
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "scripts": {
+    "test": "phpunit --colors=always",
+    "validate:package": [
+      "composer validate --strict",
+      "php scripts/lint.php",
+      "npm run validate"
+    ]
+  }
+}
